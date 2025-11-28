@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ========================= */
+/*   PERSONALIZACIÓN PROPIA  */
+/* ========================= */
+
+/* Fuerza a que los botones Editar y Eliminar estén visibles y alineados */
+.actions {
+    display: flex !important;
+    gap: 10px;
+}
+
+/* Evita que Breeze aplique estilos conflictivos en tabla */
+td {
+    vertical-align: middle !important;
+}
+
